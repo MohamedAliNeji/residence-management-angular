@@ -1,80 +1,126 @@
-<div class="bg-light py-5 mb-5 border-bottom">
-  <div class="container">
-    <div class="row align-items-center">
-      <div class="col-lg-7">
-        <h1 class="display-3 fw-bold text-dark mb-3">Find Your Perfect <span class="text-primary">Residence.</span></h1>
-        <p class="lead text-muted mb-4">
-          Manage, browse, and organize residential properties with ease. Our platform helps you track availability,
-          locations, and property details in one place.
-        </p>
-        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-          <button type="button" routerLink="/list-res" class="btn btn-primary btn-lg px-4 me-md-2 shadow">
-            <i class="bi bi-houses-fill"></i> View All Residences
-          </button>
-          <button type="button" routerLink="/add-res" class="btn btn-outline-secondary btn-lg px-4">
-            <i class="bi bi-plus-circle"></i> Add New
-          </button>
-        </div>
+<div class="home-wrapper">
+
+  <!-- ── HERO ── -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="status-chip">
+        <span class="pulse-dot"></span>
+        Live Multitenant System
       </div>
-      <div class="col-lg-5 d-none d-lg-block">
-        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=1000"
-          class="img-fluid rounded-4 shadow-lg" alt="Modern House">
+      <h1>Digitalizing Care,<br><span class="highlight">Empowering Life.</span></h1>
+      <p class="hero-desc">A secure platform designed to optimize medical workflows, ensuring complete data isolation
+        and improved patient outcomes globally.</p>
+      <div class="hero-btns">
+        <button class="btn-primary">Explore Modules</button>
+        <button class="btn-outline-glass">View Documentation</button>
       </div>
     </div>
-  </div>
+
+    <div class="hero-visual">
+      <!-- Main chart card -->
+      <div class="glass-card main-stats">
+        <div class="card-label">Patient Activity · 7d</div>
+        <div class="chart-bars">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+        <div class="chart-footer">
+          <span>Mon — Sun</span>
+          <span class="live-badge"><span class="live-dot"></span> Live</span>
+        </div>
+      </div>
+
+      <!-- Reliability card -->
+      <div class="glass-card sub-stats">
+        <span class="val">99.9%</span>
+        <span class="lbl">System Reliability</span>
+      </div>
+
+      <!-- Patients card -->
+      <div class="glass-card patients-card">
+        <div class="stat-val">12.4k</div>
+        <div class="stat-lbl">Active Patients</div>
+        <div class="trend">↑ 8.2% this week</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SDG STRIP ── -->
+  <section class="sdg-grid">
+    <div class="sdg-item">
+      <div class="sdg-icon-wrap">
+        <span class="sdg-icon">03</span>
+      </div>
+      <div class="sdg-info">
+        <h3>Good Health</h3>
+        <p>Enhancing service delivery and medical record accuracy.</p>
+      </div>
+    </div>
+    <div class="sdg-item">
+      <div class="sdg-icon-wrap">
+        <span class="sdg-icon">09</span>
+      </div>
+      <div class="sdg-info">
+        <h3>Innovation</h3>
+        <p>A robust infrastructure for digital-first clinics.</p>
+      </div>
+    </div>
+    <div class="sdg-item">
+      <div class="sdg-icon-wrap">
+        <span class="sdg-icon">10</span>
+      </div>
+      <div class="sdg-info">
+        <h3>Equality</h3>
+        <p>Accessible healthcare regardless of location or organization.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MODULES ── -->
+  <section class="module-showcase">
+    <p class="section-eyebrow">Platform Capabilities</p>
+    <h2 class="section-title">Core Ecosystem</h2>
+    <p class="section-sub">Everything a modern healthcare organization needs, built into one unified platform.</p>
+
+    <div class="module-grid">
+      <div class="m-card">
+        <div class="m-icon-wrap">
+          <div class="m-icon">💊</div>
+        </div>
+        <h4>Pharmacy</h4>
+        <p>Inventory tracking and automated expiry alerts.</p>
+        <div class="m-card-arrow">→</div>
+      </div>
+      <div class="m-card">
+        <div class="m-icon-wrap">
+          <div class="m-icon">🚑</div>
+        </div>
+        <h4>Ambulance</h4>
+        <p>Real-time vehicle status and driver assignment.</p>
+        <div class="m-card-arrow">→</div>
+      </div>
+      <div class="m-card">
+        <div class="m-icon-wrap">
+          <div class="m-icon">📑</div>
+        </div>
+        <h4>Billing</h4>
+        <p>Automated invoicing and insurance management.</p>
+        <div class="m-card-arrow">→</div>
+      </div>
+      <div class="m-card">
+        <div class="m-icon-wrap">
+          <div class="m-icon">⚙️</div>
+        </div>
+        <h4>Equipment</h4>
+        <p>Predictive maintenance for surgical and ICU tools.</p>
+        <div class="m-card-arrow">→</div>
+      </div>
+    </div>
+  </section>
+
 </div>
-
-<div class="container mb-5">
-  <div class="text-center mb-5">
-    <h2 class="fw-bold">Why Use Our Platform?</h2>
-    <div class="mx-auto bg-primary" style="height: 3px; width: 60px;"></div>
-  </div>
-
-  <div class="row g-4">
-    <div class="col-md-4">
-      <div class="card h-100 border-0 shadow-sm p-3">
-        <div class="card-body">
-          <div
-            class="feature-icon bg-primary bg-gradient text-white rounded-3 mb-3 d-inline-flex align-items-center justify-content-center px-3 py-2">
-            <i class="bi bi-search fs-4"></i>
-          </div>
-          <h5 class="fw-bold">Advanced Search</h5>
-          <p class="text-muted">Quickly filter through hundreds of properties by name or location to find exactly what
-            you need.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 border-0 shadow-sm p-3">
-        <div class="card-body">
-          <div
-            class="feature-icon bg-success bg-gradient text-white rounded-3 mb-3 d-inline-flex align-items-center justify-content-center px-3 py-2">
-            <i class="bi bi-shield-check fs-4"></i>
-          </div>
-          <h5 class="fw-bold">Status Tracking</h5>
-          <p class="text-muted">Real-time updates on property availability. Know instantly if a residence is available
-            or occupied.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="card h-100 border-0 shadow-sm p-3">
-        <div class="card-body">
-          <div
-            class="feature-icon bg-warning bg-gradient text-white rounded-3 mb-3 d-inline-flex align-items-center justify-content-center px-3 py-2">
-            <i class="bi bi-pencil-square fs-4"></i>
-          </div>
-          <h5 class="fw-bold">Easy Management</h5>
-          <p class="text-muted">An intuitive interface to add, update, or delete property listings in just a few clicks.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<footer class="text-center text-muted py-4 border-top">
-  <p>© 2026 Mohamed Ali Neji Project. Built with Angular & Bootstrap.</p>
-</footer>
